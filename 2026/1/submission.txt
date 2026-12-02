@@ -1,4 +1,8 @@
 
+# 1
+
+
+## Part 1
 cat input.txt | sort | uniq -c | sort -r | head -3                                                       
     7 895
     6 991
@@ -9,6 +13,21 @@ Python 3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)] o
 Type "help", "copyright", "credits" or "license" for more information.
 >>> 895*991*630
 558775350
+>>>
+
+## Part 2
+
+    ~/Dev/AdventOfCode/2026/1    main ?1  cat input.txt | sort | uniq -c | sort -r | tail -4                                                              ✔  11:05:54  
+   2 726
+   1 457
+   1 258
+   1
+
+    ~/Dev/AdventOfCode/2026/1    main ?1  python3                                                                                                         ✔  11:05:57  
+Python 3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 726*457*258
+85599756
 >>>
 
 
